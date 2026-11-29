@@ -1,11 +1,11 @@
 {
   "profile": "MAGNITUDE_TIME_V1",
-  "updated_at": 1795955742193,
+  "updated_at": 1795985843170,
   "combinations": [
     {
       "engine": "original",
-      "signals": 199,
-      "pending": 9,
+      "signals": 200,
+      "pending": 10,
       "HIT": 102,
       "APPROXIMATE": 33,
       "LATE": 27,
@@ -97,7 +97,7 @@
     }
   ],
   "status": "COLLECTING_NO_CONFIRMED_IMPROVEMENT",
-  "registered_decisions": 1587,
+  "registered_decisions": 1596,
   "limits": "New contracts only; different directions/selection frequencies. Shared target from original range. Rates are descriptive, not independent-trial evidence or profitability.",
   "winner": null
 }
