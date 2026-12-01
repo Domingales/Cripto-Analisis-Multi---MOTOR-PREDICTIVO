@@ -13210,5 +13210,95 @@
     "commit": "beb8e4bf277a69c203e85138b4747353fc4f968a",
     "confirmed_at": 1796048791282,
     "run_id": "46437334713"
+  },
+  "SOL-1d-1796083199999": {
+    "event_sha256": "8a4b26a2b2940ecd708999607277a2615b880a2418b81c42883ba55ba5ccc837",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "ETH-1d-1796083199999": {
+    "event_sha256": "ad338ed6d0a1ed97fbd4f3b86ae2c318b04b6b95406aa6431194f52ce12ac200",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "ARB-1d-1796083199999": {
+    "event_sha256": "a58f84f0948985b9f0f0b9c1f08a7350ba27aa1a9e931a372f9ca92f490c9fc1",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "ATOM-1d-1796083199999": {
+    "event_sha256": "34423b87a8320ee2dd89c1af84026aa8c44f1bedc3c55914a24e80c90e67d2d0",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "VET-1d-1796083199999": {
+    "event_sha256": "d2c0c3e6f87b333f63e9a9080ea14ec0444bffcfb9d77b3d34e2a86b51792388",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "TRX-15m-1796100299999": {
+    "event_sha256": "8ff83af548488c05f8f54f2cbd3a1390e00c19329bf575b2a12d832907342149",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "TRX-30m-1796099399999": {
+    "event_sha256": "cf8b39281d29d505a97df23d3f7f104698fc0c7bda3fed8a53ceba09ab30b9f9",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "TRX-1h-1796097599999": {
+    "event_sha256": "fbc507ecf1f23ffc312b5c55a457d620dd9cde7d68779a89998c43ad3664c1b2",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "TRX-4h-1796097599999": {
+    "event_sha256": "3c796b8fd86e8d6e991531184c7987f7566a31b76cae97d6eb91f2bb690b2ddc",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "RUNE-15m-1796100299999": {
+    "event_sha256": "f6e86ab70b427622b7a7430ebbb53fbc0dcd942771d70e94eabc014a5847996f",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "RUNE-30m-1796099399999": {
+    "event_sha256": "c977911714f686203cfa0c9549f80d2b3f20bd2c339b42336c6842cd464ed485",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "RUNE-1h-1796097599999": {
+    "event_sha256": "645c20b0ea25a26caa1a92c71fc673baa940a9a20a58fbae308a06c6ef60ebff",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "RUNE-4h-1796097599999": {
+    "event_sha256": "795cfbb6f460ce54e157a57fa1cb933f0a5184d18e91e0fad406f242ecf0f872",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "RUNE-1d-1796083199999": {
+    "event_sha256": "76d88a60c5fbbec14ae62adf11f2912bf61ca9a2d9412e52125756dcbeb1c89c",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
+  },
+  "ADA-4h-1796097599999": {
+    "event_sha256": "1b5aa9c1cd2b7480e49b8394cfd8d2c1e56402e4b14b33e5c37c3f5e977c0065",
+    "commit": "dcb08a80e6860466b2d02145f7edb60eed8608b1",
+    "confirmed_at": 1796101502671,
+    "run_id": "46579253112"
   }
 }
