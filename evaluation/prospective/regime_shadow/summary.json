@@ -4,7 +4,7 @@
   "by_regime": {
     "RANGE_OR_MIXED": {
       "baseline": {
-        "decisions": 35,
+        "decisions": 36,
         "signals": 3,
         "resolved": 3,
         "HIT": 0,
@@ -16,10 +16,10 @@
           0.0,
           0.5615060804490177
         ],
-        "coverage": 0.08571428571428572
+        "coverage": 0.08333333333333333
       },
       "rejected_filter_shadow": {
-        "decisions": 35,
+        "decisions": 36,
         "signals": 0,
         "resolved": 0,
         "HIT": 0,
@@ -35,15 +35,15 @@
       "baseline": {
         "decisions": 140,
         "signals": 38,
-        "resolved": 37,
+        "resolved": 38,
         "HIT": 18,
-        "FAIL": 19,
+        "FAIL": 20,
         "NEUTRAL": 0,
-        "PENDING": 1,
-        "accuracy": 0.4864864864864865,
+        "PENDING": 0,
+        "accuracy": 0.47368421052631576,
         "descriptive_wilson_interval": [
-          0.33446153327211037,
-          0.6410536277401908
+          0.3247877880894159,
+          0.6274128925728913
         ],
         "coverage": 0.2714285714285714
       },
