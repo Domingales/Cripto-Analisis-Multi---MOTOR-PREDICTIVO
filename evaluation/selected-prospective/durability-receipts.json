@@ -13624,5 +13624,59 @@
     "commit": "5da2ff24517b52371a0e4ebba2cb76fb6de5e1d8",
     "confirmed_at": 1796383315473,
     "run_id": "47323134310"
+  },
+  "TRX-15m-1796413499999": {
+    "event_sha256": "a942a8f679c8486e55252591f39fce7524719fdb0b0d529dc96b5dde7fa60c8b",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "TRX-30m-1796412599999": {
+    "event_sha256": "347f6d4f092a46317ae5843fbda3940a81da0cbc4f0cad8e9b069f2764964c83",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "TRX-1h-1796410799999": {
+    "event_sha256": "785f2d9bc983978877b263393fc8aba984bfa2f00329527070a219e97ca6d54c",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "TRX-4h-1796399999999": {
+    "event_sha256": "19ba609af2b9f2666da1ce850d6eb5a4705c7f02432b867adba1568aa4d28348",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "RUNE-15m-1796413499999": {
+    "event_sha256": "e4bf11ede1f4cb4eae7d84d57a75b7c08cb28921209c0a1bdfc47727413e0d17",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "RUNE-30m-1796412599999": {
+    "event_sha256": "0b705d17d8628c80ef44876d47979ef778c09c67fc5a78cb44608d02114bd300",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "RUNE-1h-1796410799999": {
+    "event_sha256": "3f00ee8a4c82a821fe5c56122694b16b53d955d5cc149d61964a7255e130a674",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "RUNE-4h-1796399999999": {
+    "event_sha256": "ea928c047f4177e23808919ba50fe30c4976242e4c3026781684c918d12461bb",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
+  },
+  "ADA-4h-1796399999999": {
+    "event_sha256": "92f65d2ef121ee2be9e8aea9a42f4267537ae87248662755f72003571181b7f8",
+    "commit": "09354146d13898e5a9560bcba2aad88acbc81108",
+    "confirmed_at": 1796414284132,
+    "run_id": "47412593194"
   }
 }
