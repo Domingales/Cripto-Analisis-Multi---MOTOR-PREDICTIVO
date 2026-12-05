@@ -33,22 +33,22 @@
     },
     "TREND_DOWN": {
       "baseline": {
-        "decisions": 144,
-        "signals": 39,
+        "decisions": 145,
+        "signals": 40,
         "resolved": 39,
         "HIT": 19,
         "FAIL": 20,
         "NEUTRAL": 0,
-        "PENDING": 0,
+        "PENDING": 1,
         "accuracy": 0.48717948717948717,
         "descriptive_wilson_interval": [
           0.3386492878313309,
           0.6380089135430342
         ],
-        "coverage": 0.2708333333333333
+        "coverage": 0.27586206896551724
       },
       "rejected_filter_shadow": {
-        "decisions": 144,
+        "decisions": 145,
         "signals": 22,
         "resolved": 22,
         "HIT": 7,
@@ -60,7 +60,7 @@
           0.1636038735469248,
           0.5268177721716065
         ],
-        "coverage": 0.1527777777777778
+        "coverage": 0.15172413793103448
       }
     },
     "TREND_UP": {
