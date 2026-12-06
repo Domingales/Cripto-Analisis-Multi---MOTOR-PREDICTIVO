@@ -33,7 +33,7 @@
     },
     "TREND_DOWN": {
       "baseline": {
-        "decisions": 146,
+        "decisions": 147,
         "signals": 40,
         "resolved": 39,
         "HIT": 19,
@@ -45,10 +45,10 @@
           0.3386492878313309,
           0.6380089135430342
         ],
-        "coverage": 0.273972602739726
+        "coverage": 0.272108843537415
       },
       "rejected_filter_shadow": {
-        "decisions": 146,
+        "decisions": 147,
         "signals": 22,
         "resolved": 22,
         "HIT": 7,
@@ -60,7 +60,7 @@
           0.1636038735469248,
           0.5268177721716065
         ],
-        "coverage": 0.1506849315068493
+        "coverage": 0.14965986394557823
       }
     },
     "TREND_UP": {
