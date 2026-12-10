@@ -1846,5 +1846,13 @@
     "total_decisions": 2433,
     "protocol_sha256": "e0a5fe96c1cab432a39ebbcca95ecbdc167d287a714043b4e04f1a4e95fd47dc",
     "completed_at": 1796882558774
+  },
+  {
+    "run_id": "48671997603",
+    "recovered_decisions": 2433,
+    "new_decisions": 9,
+    "total_decisions": 2442,
+    "protocol_sha256": "e0a5fe96c1cab432a39ebbcca95ecbdc167d287a714043b4e04f1a4e95fd47dc",
+    "completed_at": 1796945483762
   }
 ]
