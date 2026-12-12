@@ -33,34 +33,34 @@
     },
     "TREND_DOWN": {
       "baseline": {
-        "decisions": 157,
-        "signals": 42,
-        "resolved": 41,
+        "decisions": 158,
+        "signals": 43,
+        "resolved": 42,
         "HIT": 20,
-        "FAIL": 21,
+        "FAIL": 22,
         "NEUTRAL": 0,
         "PENDING": 1,
-        "accuracy": 0.4878048780487805,
+        "accuracy": 0.47619047619047616,
         "descriptive_wilson_interval": [
-          0.3425418723993569,
-          0.6351574068413481
+          0.3335936447596496,
+          0.6227778605979295
         ],
-        "coverage": 0.267515923566879
+        "coverage": 0.2721518987341772
       },
       "rejected_filter_shadow": {
-        "decisions": 157,
+        "decisions": 158,
         "signals": 23,
-        "resolved": 22,
+        "resolved": 23,
         "HIT": 7,
-        "FAIL": 15,
+        "FAIL": 16,
         "NEUTRAL": 0,
-        "PENDING": 1,
-        "accuracy": 0.3181818181818182,
+        "PENDING": 0,
+        "accuracy": 0.30434782608695654,
         "descriptive_wilson_interval": [
-          0.1636038735469248,
-          0.5268177721716065
+          0.15603828020972454,
+          0.5086612906057261
         ],
-        "coverage": 0.1464968152866242
+        "coverage": 0.14556962025316456
       }
     },
     "TREND_UP": {
