@@ -1,17 +1,17 @@
 {
   "profile": "MAGNITUDE_TIME_V1",
-  "updated_at": 1797489378304,
+  "updated_at": 1797515225990,
   "combinations": [
     {
       "engine": "original",
       "signals": 261,
-      "pending": 6,
+      "pending": 5,
       "HIT": 139,
-      "APPROXIMATE": 40,
+      "APPROXIMATE": 41,
       "LATE": 34,
       "FAIL": 42,
-      "exact_rate": 0.5450980392156862,
-      "approximate_or_exact_rate": 0.7019607843137254,
+      "exact_rate": 0.54296875,
+      "approximate_or_exact_rate": 0.703125,
       "first_nonoverlap_ids": [
         "TRX-1h-1792576799999",
         "RUNE-30m-1792578599999",
@@ -117,7 +117,7 @@
     }
   ],
   "status": "COLLECTING_NO_CONFIRMED_IMPROVEMENT",
-  "registered_decisions": 2001,
+  "registered_decisions": 2010,
   "limits": "New contracts only; different directions/selection frequencies. Shared target from original range. Rates are descriptive, not independent-trial evidence or profitability.",
   "winner": null
 }
