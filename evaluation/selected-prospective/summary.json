@@ -1,7 +1,7 @@
 {
   "status": "COLLECTING_NO_CONFIRMED_IMPROVEMENT",
   "protocol_sha256": "e0a5fe96c1cab432a39ebbcca95ecbdc167d287a714043b4e04f1a4e95fd47dc",
-  "updated_at": 1797562057562,
+  "updated_at": 1797588359468,
   "combinations": [
     {
       "symbol": "SOL",
@@ -512,7 +512,7 @@
       "symbol": "TRX",
       "timeframe": "15m",
       "engine": "original",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 14,
       "pending": 0,
       "accuracy": 0.46153846153846156,
@@ -524,7 +524,7 @@
       "symbol": "TRX",
       "timeframe": "15m",
       "engine": "alternative",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 0,
       "pending": 0,
       "accuracy": null,
@@ -532,8 +532,8 @@
       "FAIL": 0,
       "NEUTRAL": 0,
       "probability_quality": {
-        "scored_resolved": 211,
-        "brier": 0.2574806205517786,
+        "scored_resolved": 212,
+        "brier": 0.25777365324999685,
         "calibration_bins": [
           {
             "low": 0.0,
@@ -573,9 +573,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "cases": 206,
-            "mean_probability": 0.5583772948654209,
-            "observed_hit_rate": 0.47572815533980584
+            "cases": 207,
+            "mean_probability": 0.5584109064990238,
+            "observed_hit_rate": 0.47342995169082125
           },
           {
             "low": 0.6,
@@ -613,7 +613,7 @@
       "symbol": "TRX",
       "timeframe": "30m",
       "engine": "original",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 20,
       "pending": 0,
       "accuracy": 0.5,
@@ -625,7 +625,7 @@
       "symbol": "TRX",
       "timeframe": "30m",
       "engine": "alternative",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 0,
       "pending": 0,
       "accuracy": null,
@@ -633,8 +633,8 @@
       "FAIL": 0,
       "NEUTRAL": 0,
       "probability_quality": {
-        "scored_resolved": 211,
-        "brier": 0.25839648672319776,
+        "scored_resolved": 212,
+        "brier": 0.2586926564163769,
         "calibration_bins": [
           {
             "low": 0.0,
@@ -674,9 +674,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "cases": 202,
-            "mean_probability": 0.5601501338774778,
-            "observed_hit_rate": 0.4752475247524752
+            "cases": 203,
+            "mean_probability": 0.5601825538291099,
+            "observed_hit_rate": 0.4729064039408867
           },
           {
             "low": 0.6,
@@ -714,7 +714,7 @@
       "symbol": "TRX",
       "timeframe": "1h",
       "engine": "original",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 37,
       "pending": 0,
       "accuracy": 0.5142857142857142,
@@ -726,7 +726,7 @@
       "symbol": "TRX",
       "timeframe": "1h",
       "engine": "alternative",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 2,
       "pending": 0,
       "accuracy": 0.5,
@@ -734,8 +734,8 @@
       "FAIL": 1,
       "NEUTRAL": 0,
       "probability_quality": {
-        "scored_resolved": 211,
-        "brier": 0.25855877759836826,
+        "scored_resolved": 212,
+        "brier": 0.2588489400273571,
         "calibration_bins": [
           {
             "low": 0.0,
@@ -775,9 +775,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "cases": 198,
-            "mean_probability": 0.5531535923268356,
-            "observed_hit_rate": 0.4696969696969697
+            "cases": 199,
+            "mean_probability": 0.5532168915242196,
+            "observed_hit_rate": 0.46733668341708545
           },
           {
             "low": 0.6,
@@ -815,7 +815,7 @@
       "symbol": "TRX",
       "timeframe": "4h",
       "engine": "original",
-      "decisions": 241,
+      "decisions": 242,
       "signals": 42,
       "pending": 0,
       "accuracy": 0.5476190476190477,
@@ -827,7 +827,7 @@
       "symbol": "TRX",
       "timeframe": "4h",
       "engine": "alternative",
-      "decisions": 241,
+      "decisions": 242,
       "signals": 14,
       "pending": 0,
       "accuracy": 0.2857142857142857,
@@ -916,7 +916,7 @@
       "symbol": "RUNE",
       "timeframe": "15m",
       "engine": "original",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 13,
       "pending": 0,
       "accuracy": 0.6666666666666666,
@@ -928,7 +928,7 @@
       "symbol": "RUNE",
       "timeframe": "15m",
       "engine": "alternative",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 0,
       "pending": 0,
       "accuracy": null,
@@ -936,8 +936,8 @@
       "FAIL": 0,
       "NEUTRAL": 0,
       "probability_quality": {
-        "scored_resolved": 241,
-        "brier": 0.250246095515702,
+        "scored_resolved": 242,
+        "brier": 0.25027832538942774,
         "calibration_bins": [
           {
             "low": 0.0,
@@ -977,9 +977,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "cases": 241,
-            "mean_probability": 0.503887388314314,
-            "observed_hit_rate": 0.5062240663900415
+            "cases": 242,
+            "mean_probability": 0.5039043082486963,
+            "observed_hit_rate": 0.5041322314049587
           },
           {
             "low": 0.6,
@@ -1017,7 +1017,7 @@
       "symbol": "RUNE",
       "timeframe": "30m",
       "engine": "original",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 23,
       "pending": 0,
       "accuracy": 0.4782608695652174,
@@ -1029,7 +1029,7 @@
       "symbol": "RUNE",
       "timeframe": "30m",
       "engine": "alternative",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 0,
       "pending": 0,
       "accuracy": null,
@@ -1037,8 +1037,8 @@
       "FAIL": 0,
       "NEUTRAL": 0,
       "probability_quality": {
-        "scored_resolved": 242,
-        "brier": 0.2502956098767027,
+        "scored_resolved": 243,
+        "brier": 0.2503182999974498,
         "calibration_bins": [
           {
             "low": 0.0,
@@ -1078,9 +1078,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "cases": 242,
-            "mean_probability": 0.5028794866489122,
-            "observed_hit_rate": 0.4297520661157025
+            "cases": 243,
+            "mean_probability": 0.5028914062414971,
+            "observed_hit_rate": 0.4279835390946502
           },
           {
             "low": 0.6,
@@ -1118,7 +1118,7 @@
       "symbol": "RUNE",
       "timeframe": "1h",
       "engine": "original",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 48,
       "pending": 0,
       "accuracy": 0.4166666666666667,
@@ -1130,7 +1130,7 @@
       "symbol": "RUNE",
       "timeframe": "1h",
       "engine": "alternative",
-      "decisions": 247,
+      "decisions": 248,
       "signals": 0,
       "pending": 0,
       "accuracy": null,
@@ -1138,8 +1138,8 @@
       "FAIL": 0,
       "NEUTRAL": 0,
       "probability_quality": {
-        "scored_resolved": 242,
-        "brier": 0.25016385074927183,
+        "scored_resolved": 243,
+        "brier": 0.2501827029373016,
         "calibration_bins": [
           {
             "low": 0.0,
@@ -1179,9 +1179,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "cases": 242,
-            "mean_probability": 0.5031026624440095,
-            "observed_hit_rate": 0.4793388429752066
+            "cases": 243,
+            "mean_probability": 0.5031093289739264,
+            "observed_hit_rate": 0.4773662551440329
           },
           {
             "low": 0.6,
@@ -1219,7 +1219,7 @@
       "symbol": "RUNE",
       "timeframe": "4h",
       "engine": "original",
-      "decisions": 241,
+      "decisions": 242,
       "signals": 36,
       "pending": 3,
       "accuracy": 0.18181818181818182,
@@ -1231,7 +1231,7 @@
       "symbol": "RUNE",
       "timeframe": "4h",
       "engine": "alternative",
-      "decisions": 241,
+      "decisions": 242,
       "signals": 0,
       "pending": 0,
       "accuracy": null,
@@ -1421,7 +1421,7 @@
       "symbol": "ADA",
       "timeframe": "4h",
       "engine": "original",
-      "decisions": 241,
+      "decisions": 242,
       "signals": 59,
       "pending": 2,
       "accuracy": 0.42105263157894735,
@@ -1433,7 +1433,7 @@
       "symbol": "ADA",
       "timeframe": "4h",
       "engine": "alternative",
-      "decisions": 241,
+      "decisions": 242,
       "signals": 0,
       "pending": 0,
       "accuracy": null,
