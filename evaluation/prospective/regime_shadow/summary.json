@@ -4,7 +4,7 @@
   "by_regime": {
     "RANGE_OR_MIXED": {
       "baseline": {
-        "decisions": 52,
+        "decisions": 53,
         "signals": 4,
         "resolved": 4,
         "HIT": 1,
@@ -16,10 +16,10 @@
           0.045586062644636216,
           0.6993639475573634
         ],
-        "coverage": 0.07692307692307693
+        "coverage": 0.07547169811320754
       },
       "rejected_filter_shadow": {
-        "decisions": 52,
+        "decisions": 53,
         "signals": 0,
         "resolved": 0,
         "HIT": 0,
@@ -35,30 +35,30 @@
       "baseline": {
         "decisions": 168,
         "signals": 47,
-        "resolved": 45,
+        "resolved": 46,
         "HIT": 23,
-        "FAIL": 22,
+        "FAIL": 23,
         "NEUTRAL": 0,
-        "PENDING": 2,
-        "accuracy": 0.5111111111111111,
+        "PENDING": 1,
+        "accuracy": 0.5,
         "descriptive_wilson_interval": [
-          0.3700422432648975,
-          0.6504321064697549
+          0.3611870167007236,
+          0.6388129832992764
         ],
         "coverage": 0.27976190476190477
       },
       "rejected_filter_shadow": {
         "decisions": 168,
         "signals": 25,
-        "resolved": 23,
+        "resolved": 24,
         "HIT": 7,
-        "FAIL": 16,
+        "FAIL": 17,
         "NEUTRAL": 0,
-        "PENDING": 2,
-        "accuracy": 0.30434782608695654,
+        "PENDING": 1,
+        "accuracy": 0.2916666666666667,
         "descriptive_wilson_interval": [
-          0.15603828020972454,
-          0.5086612906057261
+          0.14914460334164278,
+          0.49168063658709704
         ],
         "coverage": 0.1488095238095238
       }
