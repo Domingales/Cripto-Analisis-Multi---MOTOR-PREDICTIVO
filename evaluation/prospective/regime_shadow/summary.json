@@ -4,7 +4,7 @@
   "by_regime": {
     "RANGE_OR_MIXED": {
       "baseline": {
-        "decisions": 53,
+        "decisions": 54,
         "signals": 4,
         "resolved": 4,
         "HIT": 1,
@@ -16,10 +16,10 @@
           0.045586062644636216,
           0.6993639475573634
         ],
-        "coverage": 0.07547169811320754
+        "coverage": 0.07407407407407407
       },
       "rejected_filter_shadow": {
-        "decisions": 53,
+        "decisions": 54,
         "signals": 0,
         "resolved": 0,
         "HIT": 0,
