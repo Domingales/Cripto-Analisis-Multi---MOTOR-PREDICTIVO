@@ -1,11 +1,11 @@
 {
   "profile": "MAGNITUDE_TIME_V1",
-  "updated_at": 1798271551087,
+  "updated_at": 1798298258563,
   "combinations": [
     {
       "engine": "original",
-      "signals": 312,
-      "pending": 14,
+      "signals": 314,
+      "pending": 16,
       "HIT": 165,
       "APPROXIMATE": 49,
       "LATE": 36,
@@ -108,7 +108,8 @@
         "TRX-15m-1797993899999",
         "RUNE-1h-1798109999999",
         "TRX-1h-1798138799999",
-        "RUNE-4h-1798228799999"
+        "RUNE-4h-1798228799999",
+        "RUNE-15m-1798297199999"
       ]
     },
     {
@@ -129,7 +130,7 @@
     }
   ],
   "status": "COLLECTING_NO_CONFIRMED_IMPROVEMENT",
-  "registered_decisions": 2388,
+  "registered_decisions": 2397,
   "limits": "New contracts only; different directions/selection frequencies. Shared target from original range. Rates are descriptive, not independent-trial evidence or profitability.",
   "winner": null
 }
