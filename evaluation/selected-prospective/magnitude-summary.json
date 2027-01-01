@@ -1,17 +1,17 @@
 {
   "profile": "MAGNITUDE_TIME_V1",
-  "updated_at": 1798804392903,
+  "updated_at": 1798835240774,
   "combinations": [
     {
       "engine": "original",
-      "signals": 330,
+      "signals": 331,
       "pending": 4,
-      "HIT": 171,
+      "HIT": 172,
       "APPROXIMATE": 57,
       "LATE": 41,
       "FAIL": 57,
-      "exact_rate": 0.5245398773006135,
-      "approximate_or_exact_rate": 0.6993865030674846,
+      "exact_rate": 0.5259938837920489,
+      "approximate_or_exact_rate": 0.7003058103975535,
       "first_nonoverlap_ids": [
         "TRX-1h-1792576799999",
         "RUNE-30m-1792578599999",
@@ -121,14 +121,14 @@
     },
     {
       "engine": "alternative",
-      "signals": 23,
-      "pending": 2,
-      "HIT": 8,
+      "signals": 24,
+      "pending": 1,
+      "HIT": 9,
       "APPROXIMATE": 7,
       "LATE": 3,
-      "FAIL": 3,
-      "exact_rate": 0.38095238095238093,
-      "approximate_or_exact_rate": 0.7142857142857143,
+      "FAIL": 4,
+      "exact_rate": 0.391304347826087,
+      "approximate_or_exact_rate": 0.6956521739130435,
       "first_nonoverlap_ids": [
         "TRX-4h-1792583999999",
         "TRX-1h-1793044799999",
@@ -140,7 +140,7 @@
     }
   ],
   "status": "COLLECTING_NO_CONFIRMED_IMPROVEMENT",
-  "registered_decisions": 2622,
+  "registered_decisions": 2631,
   "limits": "New contracts only; different directions/selection frequencies. Shared target from original range. Rates are descriptive, not independent-trial evidence or profitability.",
   "winner": null
 }
