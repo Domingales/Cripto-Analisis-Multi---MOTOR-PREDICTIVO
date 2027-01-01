@@ -4,22 +4,22 @@
   "by_regime": {
     "RANGE_OR_MIXED": {
       "baseline": {
-        "decisions": 60,
-        "signals": 5,
+        "decisions": 61,
+        "signals": 6,
         "resolved": 5,
         "HIT": 2,
         "FAIL": 3,
         "NEUTRAL": 0,
-        "PENDING": 0,
+        "PENDING": 1,
         "accuracy": 0.4,
         "descriptive_wilson_interval": [
           0.1176182311592533,
           0.769280067791163
         ],
-        "coverage": 0.08333333333333333
+        "coverage": 0.09836065573770492
       },
       "rejected_filter_shadow": {
-        "decisions": 60,
+        "decisions": 61,
         "signals": 0,
         "resolved": 0,
         "HIT": 0,
