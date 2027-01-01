@@ -1,11 +1,11 @@
 {
   "profile": "MAGNITUDE_TIME_V1",
-  "updated_at": 1798755128359,
+  "updated_at": 1798773312323,
   "combinations": [
     {
       "engine": "original",
-      "signals": 327,
-      "pending": 5,
+      "signals": 329,
+      "pending": 7,
       "HIT": 169,
       "APPROXIMATE": 56,
       "LATE": 40,
@@ -114,7 +114,9 @@
         "ADA-4h-1798401599999",
         "TRX-1h-1798577999999",
         "RUNE-1h-1798621199999",
-        "TRX-4h-1798689599999"
+        "TRX-4h-1798689599999",
+        "VET-1d-1798761599999",
+        "RUNE-4h-1798761599999"
       ]
     },
     {
@@ -137,7 +139,7 @@
     }
   ],
   "status": "COLLECTING_NO_CONFIRMED_IMPROVEMENT",
-  "registered_decisions": 2598,
+  "registered_decisions": 2613,
   "limits": "New contracts only; different directions/selection frequencies. Shared target from original range. Rates are descriptive, not independent-trial evidence or profitability.",
   "winner": null
 }
